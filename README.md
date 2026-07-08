@@ -1,1 +1,2 @@
-# Stock-price-predictor
+# stockprice
+
